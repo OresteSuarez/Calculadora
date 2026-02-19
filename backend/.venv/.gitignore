@@ -1,0 +1,10 @@
+# Entornos virtuales
+.venv/
+backend/.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Variables de entorno
+.flaskenv

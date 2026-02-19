@@ -1,0 +1,2 @@
+FLASK_ENV=develooment
+FLASK_APP=app-calculadora.py
